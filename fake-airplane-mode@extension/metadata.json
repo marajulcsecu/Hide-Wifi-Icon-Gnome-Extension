@@ -1,0 +1,14 @@
+{
+    "name": "Fake Airplane Mode",
+    "description": "Hides WiFi icon and shows airplane mode icon while staying connected",
+    "uuid": "fake-airplane-mode@extension",
+    "shell-version": [
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+    ],
+    "version": 1,
+    "url": ""
+}
